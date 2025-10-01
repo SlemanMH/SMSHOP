@@ -1,0 +1,6 @@
+@SMSHOP.PL_HostAddress = http://localhost:5233
+
+GET {{SMSHOP.PL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
